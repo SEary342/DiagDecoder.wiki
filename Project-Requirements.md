@@ -28,12 +28,22 @@
   </tr>
   <tr>
     <td>1.4</td>
-    <td>The sw shall allow a user to select the SPN and FMI combination and the SW shall load the information about the fault code.  </td>
-    <td>Without this feature the tool is just a large table which is already available in the document repo</td>
+    <td>The SW shall allow a user to select the SPN and FMI combination and the SW shall load the information about the fault code.  </td>
+    <td>Without this feature the tool is just a large table which is already available in the document repository.</td>
+  </tr>
+  <tr>
+    <td>1.5</td>
+    <td>The SW shall allow for arranging of the information imported from the .csv file</td>
+    <td>Since the information is unique. allowing the user to arrange the information will allow for users to customize what information they need forthe role. </td>
+  </tr>
+  <tr>
+    <td>1.6</td>
+    <td>The SW shall allow for arranging of the information imported from the .csv file</td>
+    <td></td>
   </tr>
 </table>
 
-# Dedgraded Mode Decoder
+# Degraded Mode Decoder
 <table>
   <tr>
     <th>ID</th>
