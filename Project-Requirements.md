@@ -70,5 +70,9 @@
     </td>
     <td>Helps the user know how up to date their configuration is. </td>
   </tr>
+  <tr>
+    <td>The SW shall allow for easy switching between each Fault Code list</td>
+    <td>The tool will have multiple lists and will need to allow the user to switch between.</td>
+  </tr>
 </table>
 
