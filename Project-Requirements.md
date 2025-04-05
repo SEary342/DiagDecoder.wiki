@@ -37,11 +37,15 @@
     <td>Without this feature the tool is just a large table which is already available in the document repo</td>
     <td>Fault Lookup</td>
   </tr>
+</table>
+
+# Dedgraded Mode Decoder
+<table>
   <tr>
-    <td>1.5</td>
-    <td>The SW shall use the following color scheme: </td>
-    <td>Standard colors for tools. </td>
-    <td></td>
+    <th>ID</th>
+    <th>Requirement</th>
+    <th>Rational</th>
+    <th>Feature<th>
   </tr>
   <tr>
     <td>1.6</td>
@@ -64,3 +68,4 @@
     <td>Program Aesthetic</td>
   </tr>
 </table>
+
